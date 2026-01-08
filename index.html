@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DXTEEN FULL OUTグッズ計算機</title>
+    <script src="https://code.jquery.com/jquery-3.3.1.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+    <script src="./js/html2canvas.js"></script>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQHT4987VM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-WQHT4987VM');
+    </script>
+</head>
+<body>
+    <div class="container">
+    <div class="row">
+    <nav class="navbar navbar-expand-lg navbar-dark back-dxtn fixed-top" role="navigation">
+        <div class="container-fluid">
+        <a href="/" id="top-text" class="navbar-brand">DXTEEN FULL OUTグッズ計算機</a>
+        <div>
+        <div class="d-flex align-items-center"><a href="https://twitter.com/share" class="twitter-share-button">Tweet</a></div>
+        <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+'://platform.twitter.com/widgets.js';fjs.parentNode.insertBefore(js,fjs);}}(document, 'script', 'twitter-wjs');</script>
+        </div>
+    </div>
+    </nav>
+    </div>
+    <div class="row r_t">
+        <div>
+            <span>作成：aki(<a href="https://x.com/Hazelaz3" target="_blank">@Hazelaz3</a>)</span>
+            <a id="sshot" href="" style="display: none;"><button class="btn btn-warning dxtn">長押しして画像ダウンロード</button></a>
+            <br><br>
+        </div>
+    <div id="capture" class="col-lg-10 offset-lg-2">
+        <div>
+            <form class="form-group" uk-grid>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">BIGうちわ</h5><div class="d-flex flex-row-reverse">￥1,100</div></div>
+                    <div class="liner"><div>大久保波留</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(0);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="uchiwa"><button type="button" class="btn btn-secondary" onclick="plus(0);">+</button></div></div>
+                    <div class="liner"><div>田中笑太郎</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(1);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="uchiwa"><button type="button" class="btn btn-secondary" onclick="plus(1);">+</button></div></div>
+                    <div class="liner"><div>谷口太一</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(2);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="uchiwa"><button type="button" class="btn btn-secondary" onclick="plus(2);">+</button></div></div>
+                    <div class="liner"><div>寺尾香信</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(3);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="uchiwa"><button type="button" class="btn btn-secondary" onclick="plus(3);">+</button></div></div>
+                    <div class="liner"><div>平本健</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(4);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="uchiwa"><button type="button" class="btn btn-secondary" onclick="plus(4);">+</button></div></div>
+                    <div class="liner"><div>福田歩汰</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(5);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="uchiwa"><button type="button" class="btn btn-secondary" onclick="plus(5);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">アクリルスタンド</h5><div class="d-flex flex-row-reverse">￥1,100</div></div>
+                    <div class="liner"><div>大久保波留</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(6);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="akusuta"><button type="button" class="btn btn-secondary" onclick="plus(6);">+</button></div></div>
+                    <div class="liner"><div>田中笑太郎</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(7);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="akusuta"><button type="button" class="btn btn-secondary" onclick="plus(7);">+</button></div></div>
+                    <div class="liner"><div>谷口太一</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(8);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="akusuta"><button type="button" class="btn btn-secondary" onclick="plus(8);">+</button></div></div>
+                    <div class="liner"><div>寺尾香信</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(9);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="akusuta"><button type="button" class="btn btn-secondary" onclick="plus(9);">+</button></div></div>
+                    <div class="liner"><div>平本健</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(10);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="akusuta"><button type="button" class="btn btn-secondary" onclick="plus(10);">+</button></div></div>
+                    <div class="liner"><div>福田歩汰</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(11);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="akusuta"><button type="button" class="btn btn-secondary" onclick="plus(11);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">トレーディングカード</h5><div class="d-flex flex-row-reverse">￥1,100</div><br></div>
+                    <div class="liner"><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(12);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="toreka"><button type="button" class="btn btn-secondary" onclick="plus(12);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">シリコンバンド</h5><div class="d-flex flex-row-reverse">￥770</div></div>
+                    <div class="liner"><div>大久保波留</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(13);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="band"><button type="button" class="btn btn-secondary" onclick="plus(13);">+</button></div></div>
+                    <div class="liner"><div>田中笑太郎</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(14);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="band"><button type="button" class="btn btn-secondary" onclick="plus(14);">+</button></div></div>
+                    <div class="liner"><div>谷口太一</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(15);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="band"><button type="button" class="btn btn-secondary" onclick="plus(15);">+</button></div></div>
+                    <div class="liner"><div>寺尾香信</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(16);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="band"><button type="button" class="btn btn-secondary" onclick="plus(16);">+</button></div></div>
+                    <div class="liner"><div>平本健</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(17);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="band"><button type="button" class="btn btn-secondary" onclick="plus(17);">+</button></div></div>
+                    <div class="liner"><div>福田歩汰</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(18);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="band"><button type="button" class="btn btn-secondary" onclick="plus(18);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">Tシャツ</h5><div class="d-flex flex-row-reverse">￥5,500</div><br></div>
+                    <div class="liner"><div>チョコ</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(19);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="tshirts"><button type="button" class="btn btn-secondary" onclick="plus(19);">+</button></div></div>
+                    <div class="liner"><div>クリーム</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(20);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="tshirts"><button type="button" class="btn btn-secondary" onclick="plus(20);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">スウェット</h5><div class="d-flex flex-row-reverse">￥7,700</div><br></div>
+                    <div class="liner"><div>ブルーベリー</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(21);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="sweat"><button type="button" class="btn btn-secondary" onclick="plus(21);">+</button></div></div>
+                    <div class="liner"><div>ホイップ</div><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(22);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="sweat"><button type="button" class="btn btn-secondary" onclick="plus(22);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">チャーム付きポーチ</h5><div class="d-flex flex-row-reverse">￥1,900</div><br></div>
+                    <div class="liner"><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(23);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="charmpoach"><button type="button" class="btn btn-secondary" onclick="plus(23);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">コーデュロイキャップ</h5><div class="d-flex flex-row-reverse">￥4,700</div><br></div>
+                    <div class="liner"><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(24);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="cap"><button type="button" class="btn btn-secondary" onclick="plus(24);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">トートバッグ</h5><div class="d-flex flex-row-reverse">￥2,200</div><br></div>
+                    <div class="liner"><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(25);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="bag"><button type="button" class="btn btn-secondary" onclick="plus(25);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">フェイスタオル</h5><div class="d-flex flex-row-reverse">￥2,500</div><br></div>
+                    <div class="liner"><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(26);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="tawol"><button type="button" class="btn btn-secondary" onclick="plus(26);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">ネックストラップ</h5><div class="d-flex flex-row-reverse">￥1,800</div><br></div>
+                    <div class="liner"><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(27);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="strap"><button type="button" class="btn btn-secondary" onclick="plus(27);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">トレカホルダー</h5><div class="d-flex flex-row-reverse">￥1,500</div><br></div>
+                    <div class="liner"><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(28);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="holder"><button type="button" class="btn btn-secondary" onclick="plus(28);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">防災スターターキット</h5><div class="d-flex flex-row-reverse">￥7,000</div><br></div>
+                    <div class="liner"><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(29);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="bousai"><button type="button" class="btn btn-secondary" onclick="plus(29);">+</button></div></div>
+                    </div>
+                    <div class="piece">
+                    <div><h5 class="fw-bold">DXTEEN OFFICIAL LIGHT STICK</h5><div class="d-flex flex-row-reverse">￥6,600</div><br></div>
+                    <div class="liner"><div class="d-flex flex-row-reverse"><button type="button" class="btn btn-secondary" onclick="minus(30);">-</button><span class="num_hold">0</span><input class="form-control" type="hidden" value="0" name="penlight"><button type="button" class="btn btn-secondary" onclick="plus(30);">+</button></div></div>
+                    </div>
+                    </form>
+        </div>
+
+        <div id="result-erea" class="text-center">
+
+        </div>
+        <div id="result" class="text-center mb-3"></div>
+    </div>
+    <div>
+        <button id="imgmk" onclick="capture();" class="btn btn-info">画像を作成</button>
+        <br>
+        <br>
+    </div>
+    </div>
+    </div>
+    <script src="./js/calc.js"></script>
+</body>
+</html>
