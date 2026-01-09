@@ -93,6 +93,12 @@ function calc() {
         All += 6600*a;
     }
 
+    var ct = document.getElementsByName('ct');
+    for(let i = 0; i < ct.length; i++){
+        var a = Number(ct[i].value);
+        All += 550*a;
+    }
+
     var seven = Math.floor(All/7000);
     
     document.getElementById("result-erea").innerHTML = "<h3 class='text-white'>合計" + Allnum + "点</h3>" + "<h3 class='text-white'>" + All + "円</h3>" + "<h3 class='text-white'>7000円トレカ" + seven + "枚</h3>";
